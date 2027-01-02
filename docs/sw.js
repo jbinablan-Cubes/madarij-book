@@ -1,5 +1,5 @@
 /* Service worker for the Madarij book: keeps the whole book on the phone so that it opens without a connection. */
-var CACHE = 'madarij-book-eafc87afd501';
+var CACHE = 'madarij-book-da5df02c67fa';
 var FILES = ["./", "index.html", "app.css", "text.js", "speech.js", "app.js", "book.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png"];
 // A recording is fetched whole once, kept, and served in the byte ranges the player asks for.
 function audio(req, href) {
